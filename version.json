@@ -1,0 +1,39 @@
+{
+  "codigo": 28,
+  "version": "0.1.27",
+  "notas": [
+    "La segunda noche es distinta: tres lazos grandes, de diez o más",
+    "Cuando una noche trae algo nuevo, la abuela te enseña el gesto al empezar",
+    "Gana tres noches y se enciende la farola de la plaza",
+    "La noche 6 ahora tiene flores y farolas"
+  ],
+  "fecha": "2026-12-26",
+  "tamReal": 68186867,
+  "sha256Real": "cab5a3eceefdd8530d7242f30faeb4dc67b0dd100934837fc69bd766efdb4d63",
+  "trozos": [
+    {
+      "archivo": "cocuyos-0.1.27.apk",
+      "tam": 68186867
+    }
+  ],
+  "parches": [
+    {
+      "de": 27,
+      "tamDe": 68138155,
+      "archivo": "cocuyos-27-28.parche",
+      "tam": 6154133
+    },
+    {
+      "de": 26,
+      "tamDe": 68135411,
+      "archivo": "cocuyos-26-28.parche",
+      "tam": 6118951
+    },
+    {
+      "de": 23,
+      "tamDe": 61908033,
+      "archivo": "cocuyos-23-28.parche",
+      "tam": 23096179
+    }
+  ]
+}
